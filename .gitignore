@@ -1,0 +1,31 @@
+# VSCode settings
+.vscode/
+
+# Build directories
+build/
+install/
+devel/
+
+# Logs
+log/
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model files (如果你用 Git LFS，则注释掉下面这些)
+# *.pt
+# *.caffemodel
+# *.onnx
+# *.pth
+# *.ckpt
+
+# Virtual env
+venv/
+.venv/
+env/
+
+# System files
+.DS_Store
+Thumbs.db
